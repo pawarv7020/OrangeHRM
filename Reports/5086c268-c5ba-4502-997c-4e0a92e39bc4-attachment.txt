@@ -1,0 +1,2 @@
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:89 Test orangeHRM rest password started
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:92 clicking on forget your password link

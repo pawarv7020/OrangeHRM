@@ -1,0 +1,10 @@
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:61 Test orangeHRM login Started
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:64 Entering username
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:66 entering password
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:68 Clicking on login button
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:70 Varifying Login
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:72 Test orangeHRM login 003 passed
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:73 Taking Screenshot
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:75 Clicking on menu button
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:77 clicking on logout button
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:85 Test orangeHRM login completed

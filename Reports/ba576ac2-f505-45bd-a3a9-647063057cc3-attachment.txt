@@ -1,0 +1,6 @@
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:41 Test orangeHRM Logo started
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:43 Varifying Logo
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:46 Logo is present
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:47 Test orangeHRM Logo is passed
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:48 Taking Screenshot
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:57 Test orangeHRM completed

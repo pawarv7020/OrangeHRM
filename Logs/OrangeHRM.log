@@ -1,0 +1,97 @@
+2025-12-31 14:16:00,324 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 22 -->  test orangeHRM title 001 started
+2025-12-31 14:16:00,561 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 61 -->  Test orangeHRM login Started
+2025-12-31 14:16:00,622 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 41 -->  Test orangeHRM Logo started
+2025-12-31 14:16:01,325 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 24 -->  opening urlhttps://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-12-31 14:16:01,325 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 25 -->  Varifying Title
+2025-12-31 14:16:01,335 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 27 -->  title isOrangeHRM
+2025-12-31 14:16:01,336 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 28 -->  Test orangeHRM_title 001 passed
+2025-12-31 14:16:01,336 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 29 -->  taking screenshot
+2025-12-31 14:16:01,381 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 38 -->  Test orangeHRM title completed
+2025-12-31 14:16:01,561 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 64 -->  Entering username
+2025-12-31 14:16:01,623 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 43 -->  Varifying Logo
+2025-12-31 14:16:01,646 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 46 -->  Logo is present
+2025-12-31 14:16:01,646 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 47 -->  Test orangeHRM Logo is passed
+2025-12-31 14:16:01,646 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 48 -->  Taking Screenshot
+2025-12-31 14:16:01,713 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 57 -->  Test orangeHRM completed
+2025-12-31 14:16:01,737 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 66 -->  entering password
+2025-12-31 14:16:01,859 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 68 -->  Clicking on login button
+2025-12-31 14:16:01,917 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 70 -->  Varifying Login
+2025-12-31 14:16:03,643 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 72 -->  Test orangeHRM login 003 passed
+2025-12-31 14:16:03,643 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 73 -->  Taking Screenshot
+2025-12-31 14:16:03,732 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 75 -->  Clicking on menu button
+2025-12-31 14:16:03,776 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 77 -->  clicking on logout button
+2025-12-31 14:16:05,804 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 85 -->  Test orangeHRM login completed
+2025-12-31 14:49:08,593 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 89 -->  Test orangeHRM rest password started
+2025-12-31 14:49:08,850 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 61 -->  Test orangeHRM login Started
+2025-12-31 14:49:09,074 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 22 -->  test orangeHRM title 001 started
+2025-12-31 14:49:09,518 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 41 -->  Test orangeHRM Logo started
+2025-12-31 14:49:09,594 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 92 -->  clicking on forget your password link
+2025-12-31 14:49:09,850 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 64 -->  Entering username
+2025-12-31 14:49:10,012 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 66 -->  entering password
+2025-12-31 14:49:10,075 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 24 -->  opening urlhttps://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-12-31 14:49:10,075 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 25 -->  Varifying Title
+2025-12-31 14:49:10,085 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 27 -->  title isOrangeHRM
+2025-12-31 14:49:10,085 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 28 -->  Test orangeHRM_title 001 passed
+2025-12-31 14:49:10,085 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 29 -->  taking screenshot
+2025-12-31 14:49:10,106 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 68 -->  Clicking on login button
+2025-12-31 14:49:10,181 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 70 -->  Varifying Login
+2025-12-31 14:49:10,186 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 38 -->  Test orangeHRM title completed
+2025-12-31 14:49:10,518 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 43 -->  Varifying Logo
+2025-12-31 14:49:10,535 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 46 -->  Logo is present
+2025-12-31 14:49:10,535 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 47 -->  Test orangeHRM Logo is passed
+2025-12-31 14:49:10,535 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 48 -->  Taking Screenshot
+2025-12-31 14:49:10,575 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 57 -->  Test orangeHRM completed
+2025-12-31 14:49:12,007 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 72 -->  Test orangeHRM login 003 passed
+2025-12-31 14:49:12,007 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 73 -->  Taking Screenshot
+2025-12-31 14:49:12,097 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 75 -->  Clicking on menu button
+2025-12-31 14:49:12,140 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 77 -->  clicking on logout button
+2025-12-31 14:49:14,340 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 85 -->  Test orangeHRM login completed
+2025-12-31 14:52:39,306 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 89 -->  Test orangeHRM rest password started
+2025-12-31 14:52:40,307 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 92 -->  clicking on forget your password link
+2025-12-31 14:55:04,880 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 89 -->  Test orangeHRM rest password started
+2025-12-31 14:55:05,881 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 92 -->  clicking on forget your password link
+2025-12-31 14:55:06,589 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 94 -->  entering username
+2025-12-31 14:55:07,220 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 96 -->  clicking on reset button
+2025-12-31 14:55:07,298 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 98 -->  Varifying reset password
+2025-12-31 14:55:08,817 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 100 -->  Test orangeHRM reset password passed
+2025-12-31 14:55:08,817 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 101 -->  Taking Screenshot
+2025-12-31 14:55:08,913 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 109 -->  Test orangeHRM reset password completed
+2025-12-31 15:09:29,417 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 89 -->  Test orangeHRM rest password started
+2025-12-31 15:09:30,418 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 92 -->  clicking on forget your password link
+2025-12-31 15:09:30,976 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 94 -->  entering username
+2025-12-31 15:09:31,556 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 96 -->  clicking on reset button
+2025-12-31 15:09:31,607 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 98 -->  Varifying reset password
+2025-12-31 15:09:33,033 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 100 -->  Test orangeHRM reset password passed
+2025-12-31 15:09:33,033 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 101 -->  Taking Screenshot
+2025-12-31 15:09:33,068 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 109 -->  Test orangeHRM reset password completed
+2025-12-31 15:19:16,366 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 61 -->  Test orangeHRM login Started
+2025-12-31 15:19:16,416 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 22 -->  test orangeHRM title 001 started
+2025-12-31 15:19:16,450 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 90 -->  Test orangeHRM rest password started
+2025-12-31 15:19:16,623 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 41 -->  Test orangeHRM Logo started
+2025-12-31 15:19:17,367 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 64 -->  Entering username
+2025-12-31 15:19:17,417 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 24 -->  opening urlhttps://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-12-31 15:19:17,417 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 25 -->  Varifying Title
+2025-12-31 15:19:17,426 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 27 -->  title isOrangeHRM
+2025-12-31 15:19:17,427 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 28 -->  Test orangeHRM_title 001 passed
+2025-12-31 15:19:17,427 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 29 -->  taking screenshot
+2025-12-31 15:19:17,450 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 93 -->  clicking on forget your password link
+2025-12-31 15:19:17,486 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_title_001 : 38 -->  Test orangeHRM title completed
+2025-12-31 15:19:17,535 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 66 -->  entering password
+2025-12-31 15:19:17,625 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 43 -->  Varifying Logo
+2025-12-31 15:19:17,828 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 68 -->  Clicking on login button
+2025-12-31 15:19:17,910 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 70 -->  Varifying Login
+2025-12-31 15:19:18,269 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 95 -->  entering username
+2025-12-31 15:19:18,320 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 46 -->  Logo is present
+2025-12-31 15:19:18,320 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 47 -->  Test orangeHRM Logo is passed
+2025-12-31 15:19:18,320 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 48 -->  Taking Screenshot
+2025-12-31 15:19:18,373 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_Logo_002 : 57 -->  Test orangeHRM completed
+2025-12-31 15:19:18,849 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 97 -->  clicking on reset button
+2025-12-31 15:19:18,894 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 99 -->  Varifying reset password
+2025-12-31 15:19:19,664 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 72 -->  Test orangeHRM login 003 passed
+2025-12-31 15:19:19,664 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 73 -->  Taking Screenshot
+2025-12-31 15:19:19,717 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 75 -->  Clicking on menu button
+2025-12-31 15:19:19,792 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 77 -->  clicking on logout button
+2025-12-31 15:19:20,316 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 101 -->  Test orangeHRM reset password passed
+2025-12-31 15:19:20,316 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 102 -->  Taking Screenshot
+2025-12-31 15:19:20,354 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_reset_password_004 : 110 -->  Test orangeHRM reset password completed
+2025-12-31 15:19:21,813 : INFO : Test_OrangeHRM_LoginPage : test_orangeHRM_login_003 : 85 -->  Test orangeHRM login completed

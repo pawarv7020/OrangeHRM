@@ -1,0 +1,7 @@
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:22 test orangeHRM title 001 started
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:24 opening urlhttps://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:25 Varifying Title
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:27 title isOrangeHRM
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:28 Test orangeHRM_title 001 passed
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:29 taking screenshot
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:38 Test orangeHRM title completed

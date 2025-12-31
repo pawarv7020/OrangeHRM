@@ -1,0 +1,8 @@
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:90 Test orangeHRM rest password started
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:93 clicking on forget your password link
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:95 entering username
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:97 clicking on reset button
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:99 Varifying reset password
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:101 Test orangeHRM reset password passed
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:102 Taking Screenshot
+[32mINFO    [0m Test_OrangeHRM_LoginPage:test_orangeHRM_login.py:110 Test orangeHRM reset password completed
